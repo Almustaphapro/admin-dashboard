@@ -1,0 +1,63 @@
+@import url("https://unpkg.com/@webpixels/css@1.1.5/dist/index.css");
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css");
+
+/* ===== GLOBAL BACKGROUND ===== */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+/* ===== MAIN APP WRAPPER ===== */
+.bg-surface-primary {
+  background: linear-gradient(135deg, #f8fafc, #eef2ff) !important;
+}
+
+/* ===== CONTENT AREA ===== */
+.bg-surface-secondary {
+  background-color: #f1f5f9 !important;
+}
+
+/* ===== SIDEBAR ===== */
+.navbar-vertical {
+  background: linear-gradient(180deg, #020617, #0f172a) !important;
+}
+
+/* Sidebar text */
+.navbar-vertical .nav-link,
+.navbar-vertical .navbar-brand,
+.navbar-vertical span {
+  color: #e5e7eb !important;
+}
+
+/* Sidebar hover */
+.navbar-vertical .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+/* ===== HEADER ===== */
+header.bg-surface-primary {
+  background: linear-gradient(90deg, #ffffff, #eef2ff) !important;
+}
+
+/* ===== CARDS ===== */
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+}
+
+/* ===== TABLE HEADER ===== */
+.thead-light {
+  background-color: #e0e7ff;
+}
+
+/* ===== PAGINATION ACTIVE ===== */
+.page-link.bg-info {
+  background-color: #6366f1 !important;
+  border-color: #6366f1 !important;
+}
+
+
+img {
+  border-radius: 50px;
+}
